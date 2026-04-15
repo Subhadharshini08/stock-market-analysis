@@ -60,10 +60,4 @@ stock-market-analysis/
 - NSE for Indian stock market data
 
 
-Scroll down → Commit changes
-Message → "Added professional README"
-Click Commit!
 
-
-Tell me once done da!
-Your GitHub will look 100% recruiter ready! 💪🚀🔥
